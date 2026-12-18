@@ -134,7 +134,6 @@ CineMetrics-PowerBI-Dashboard/
 └── README.md
 ```
 
-*The project files listed above should be uploaded to the repository as they become available.*
 
 ## Disclaimer
 
